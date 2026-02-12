@@ -1,0 +1,10 @@
+edge-tts
+playsound==1.2.2
+SpeechRecognition
+wikipedia
+pygetwindow
+pyautogui
+pillow
+requests
+
+
